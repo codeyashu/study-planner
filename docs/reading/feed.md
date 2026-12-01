@@ -5,53 +5,64 @@ generated: true
 
 # Today's feed
 
-!!! info "27 items from the last 72 h · built Mon 30 Nov 2026 14:21 IST"
+!!! info "37 items from the last 72 h · built Tue 01 Dec 2026 21:57 IST"
     Auto-aggregated from [data/feeds.yml](https://github.com/codeyashu/study-planner/blob/main/data/feeds.yml). Skim titles; open at most 3. The curated picks live in the [digest](../digest/index.md).
 
 ## AI engineering
 
+- [Quoting Josh Dunsterville](https://simonwillison.net/2026/Dec/1/josh-dunsterville/) — *Simon Willison* · 01 Dec 21:40
+- [Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments](https://huggingface.co/blog/allenai/dr-tulu2) — *Hugging Face Blog* · 01 Dec 21:26
+- [Harness Engineering Through Configuration: What VAKRA Taught CUGA](https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra) — *Hugging Face Blog* · 01 Dec 21:20
+- [How do you know what to ask AI](https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai) — *Ben's Bites* · 01 Dec 19:33
+- [A Software Factory Doubled My Claude Code Bill](https://www.decodingai.com/p/inngest-vs-langchain-coding-agents-benchmark) — *Decoding AI* · 01 Dec 11:31
+- [OpenAI’s manifestos 📜, Anthropic delays pretraining ⏳, Google flips Anthropic 📈](https://tldr.tech/ai/2026-12-01) — *TLDR AI* · 01 Dec 05:30
+- [State of Open Source on Hugging Face: Fall 2026](https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026) — *Hugging Face Blog* · 01 Dec 03:45
+- [(AINews) Situational Awareness: 2 years in to "The Decade Ahead"](https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/) — *Latent Space* · 01 Dec 03:32
+- [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/) — *Simon Willison* · 01 Dec 01:27
+- [🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research](https://latent.space/p/your_brain_is_not_ram_your_personality_is_in_the_wetware_viren_jain_google_research/) — *Latent Space* · 01 Dec 00:21
+- [How Canva Competes in the AI Era: Models, Evals & MCP](https://latent.space/p/canva/) — *Latent Space* · 30 Nov 20:30
+- [My recent talks on the state of post-training & open models](https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post) — *Interconnects* · 30 Nov 19:45
+- [Netomi unlocks the agentic web for the enterprise](https://openai.com/business/customer-stories/netomi-2026) — *OpenAI News* · 30 Nov 13:30
+- [People must remain in control of the future](https://openai.com/index/people-must-remain-in-control-of-the-future) — *OpenAI News* · 30 Nov 05:30
+- [Smart Biz iT builds a cyber coach for small businesses with dots](https://openai.com/business/customer-stories/smart-biz-it-dots) — *OpenAI News* · 30 Nov 05:30
+- [Gemini account bans 🛑, Nvidia Auto-ontology 🧠, Claude sabotage rumors 🥷](https://tldr.tech/ai/2026-11-30) — *TLDR AI* · 30 Nov 05:30
 - [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/) — *Simon Willison* · 30 Nov 05:28
 - [sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils/) — *Simon Willison* · 30 Nov 03:58
 - [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) — *Simon Willison* · 28 Nov 23:15
-- [My AI Setup That Operates My $298,000 Solopreneurship Business](https://www.decodingai.com/p/my-ai-setup-that-operates-my-solopreneurship-business) — *Decoding AI* · 28 Nov 21:30
-- [datasette-charts-pie 0.1a0](https://simonwillison.net/2026/Nov/28/datasette-charts-pie/) — *Simon Willison* · 28 Nov 11:58
-- [(AINews) Inside the exploding Coding Data Market](https://latent.space/p/ainews-inside-the-exploding-coding-data-market/) — *Latent Space* · 28 Nov 09:15
-- [datasette-charts 0.5a0](https://simonwillison.net/2026/Nov/28/datasette-charts/) — *Simon Willison* · 28 Nov 08:20
-- [datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/) — *Simon Willison* · 28 Nov 05:27
-- [Inside the AI Training Data Market — Gabe Greenberg, G2i](https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/) — *Latent Space* · 28 Nov 03:49
 
 ## System design
 
+- [Airbnb’s Same-Day Bug Fix Pipeline for Prod LLMs](https://blog.bytebytego.com/p/airbnbs-same-day-bug-fix-pipeline) — *ByteByteGo* · 30 Nov 22:00
 - [Last Call: Cyber Monday Sale on ByteByteGo Live Courses Ends Soon](https://blog.bytebytego.com/p/last-call-cyber-monday-sale-on-bytebytego) — *ByteByteGo* · 29 Nov 22:56
-- [⏳ LIMITED TIME OFFER: All in One Interview Prep Black Friday Sale](https://blog.bytebytego.com/p/limited-time-offer-all-in-one-interview-33c) — *ByteByteGo* · 27 Nov 21:00
 
 ## Architecture
 
-- [Next.js 16.4 Makes Cache Components the Recommended Default, with ensureStatic and Navigation APIs](https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 30 Nov 12:16
-- [Microsoft Foundry Adds an Optimization Loop for Production Agents](https://www.infoq.com/news/2026/11/foundry-agent-optimizer-loop/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 30 Nov 12:01
-- [Pinecone Introduces Open Source Vector Search Extension for PostgreSQL](https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 29 Nov 13:38
-- [Google Enhances its Open-Source MaxText Training Framework for Long-Context Training](https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 28 Nov 21:30
+- [QCon San Francisco 2026: Kent Beck on Features With Futures](https://www.infoq.com/news/2026/12/qcon-sf-kent-beck-features/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 01 Dec 18:50
+- [Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands](https://www.infoq.com/news/2026/12/optimizely-malware-attack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 01 Dec 17:30
+- [Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study](https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 01 Dec 16:30
+- [Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes](https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 01 Dec 15:38
 
 ## Python
 
-- [Quiz: What Are Python Wheels and Why Should You Care?](https://realpython.com/quizzes/python-wheels/) — *Real Python* · 29 Nov 17:30
-- [Quiz: What Are Python Asterisk and Slash Special Parameters For?](https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/) — *Real Python* · 28 Nov 17:30
-
-## Java / Spring
-
-- [Java Weekly, Issue 673](https://www.baeldung.com/java-weekly-673) — *Baeldung Java Weekly* · 28 Nov 18:36
+- [Step 5 Draws a Python Reading a Book](https://realpython.com/ai-benchmark-step-5/) — *Real Python* · 01 Dec 19:30
+- [Plotting Declarative Charts With Altair](https://realpython.com/courses/plotting-declarative-charts-with-altair/) — *Real Python* · 01 Dec 19:30
 
 ## Career & leadership
 
-- [Microservices are your last resort – with Sam Newman](https://refactoring.fm/p/microservices-should-be-your-last) — *Refactoring (Luca Rossi)* · 27 Nov 16:31
+- [Inside Ramp's AI Transformation](https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation) — *The Pragmatic Engineer* · 01 Dec 21:47
+- [Human PRs, repetitions, and weekly readings!](https://refactoring.fm/p/human-prs-repetitions-and-weekly) — *Refactoring (Luca Rossi)* · 30 Nov 17:37
 
 ## News
 
-- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) — *Hacker News (best)* · 30 Nov 05:09
-- [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum) — *Hacker News (best)* · 30 Nov 05:01
-- [Banned from Google?](https://bannedfromgoogle.com/) — *Hacker News (best)* · 30 Nov 04:32
-- [MIT cryptography workshop had a panel on "Understanding the Anthropic results"](https://github.com/zkpstandard/latticefrontier/commit/fc671dd0f4bb6ebe8156477cb852e426be9b2fe3) — *Hacker News (best)* · 30 Nov 03:16
-- [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) — *Hacker News (best)* · 30 Nov 01:24
-- [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) — *Hacker News (best)* · 30 Nov 00:05
-- [Four federal cases trace $974M in Nvidia chips and servers to China](https://ailately.com/articles/chip-smuggling-route-to-china) — *Hacker News (best)* · 29 Nov 23:58
-- [Nearly 2B credentials exposed in a publicly accessible database](https://www.expressvpn.com/research/2billion-credentials-exposed) — *Hacker News (best)* · 29 Nov 22:56
+- [Advent of Code 2026](https://adventofcode.com/2026) — *Hacker News (best)* · 01 Dec 19:17
+- [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/) — *Hacker News (best)* · 01 Dec 14:21
+- [Bob's Company](https://lucumr.pocoo.org/2026/11/28/bob/) — *Hacker News (best)* · 01 Dec 14:16
+- [Best Buy Putting 4K UHD Discs Back on Store Shelves](https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/) — *Hacker News (best)* · 01 Dec 04:28
+- [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) — *Hacker News (best)* · 01 Dec 04:25
+- [Writing a paper is no longer a signal](https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/) — *Hacker News (best)* · 01 Dec 02:57
+- [Usb2shell: Root on Linux from a USB Plug-In](https://usb2shell.com/) — *Hacker News (best)* · 01 Dec 02:56
+- [CrowdGPT – A Collaboratively Trained AI](https://www.crowdgpt.net/) — *Hacker News (best)* · 01 Dec 01:18
+
+??? warning "Feeds that failed this run"
+
+    - **Import AI** — `HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed`
