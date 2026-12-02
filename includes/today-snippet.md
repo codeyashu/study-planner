@@ -1,7 +1,7 @@
-**Day 67 · Week 10 — MCP + Pydantic AI sub-agents** · 120 min
+**Day 69 · Week 10 — MCP + Pydantic AI sub-agents** · 120 min
 
-- [ ] **Agentic AI** · 60 min · MCP spec 2026-07-28: tools/resources/prompts, Streamable HTTP, stateless core, Tasks, OAuth/OIDC hardening — HF MCP course unit 1-2 → [Model Context Protocol (MCP)](tracks/agentic-ai/mcp.md) · [resource](https://modelcontextprotocol.io/specification/2026-07-28) <small>`w10-ai-1`</small>
-- [ ] **DSA** · 30 min · Design Add and Search Words Data Structure → [Tries](tracks/dsa/tries.md) · [resource](https://neetcode.io) <small>`w10-dsa-2`</small>
-- [ ] **Communication** · 30 min · Vocabulary: Strategy vocabulary: leverage, trajectory, headwinds → [Week 10 drills · day 2](tracks/communication/drills/week-10.md#day-2) <small>`w10-comm-2`</small>
+- [ ] **Agentic AI** · 60 min · Pydantic AI: Agent, deps injection, typed outputs, tools, retries — build the 'root-cause analyst' sub-agent → [Pydantic AI](tracks/agentic-ai/pydantic-ai.md) · [resource](https://ai.pydantic.dev/) <small>`w10-ai-2`</small>
+- [ ] **Java/Spring AI** · 30 min · Spring AI MCP server: @McpTool / @McpResource annotations, Streamable HTTP transport (SSE deprecated) → [Tool calling & MCP servers in Spring AI](tracks/java-spring-ai/spring-ai-tools-mcp.md) · [resource](https://spring.io/blog/2026/06/12/spring-ai-2-0-0-GA-available-now/) <small>`w10-java-1`</small>
+- [ ] **Communication** · 30 min · Idioms & phrasal verbs: Vision: north star, the big picture → [Week 10 drills · day 4](tracks/communication/drills/week-10.md#day-4) <small>`w10-comm-4`</small>
 
 *8 unfinished task(s) from the last 7 days — see [Today](today.md).*
