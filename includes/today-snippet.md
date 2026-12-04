@@ -1,7 +1,8 @@
-**Day 69 · Week 10 — MCP + Pydantic AI sub-agents** · 120 min
+**Day 70 · Week 10 — MCP + Pydantic AI sub-agents** · 120 min
 
-- [ ] **Agentic AI** · 60 min · Pydantic AI: Agent, deps injection, typed outputs, tools, retries — build the 'root-cause analyst' sub-agent → [Pydantic AI](tracks/agentic-ai/pydantic-ai.md) · [resource](https://ai.pydantic.dev/) <small>`w10-ai-2`</small>
-- [ ] **Java/Spring AI** · 30 min · Spring AI MCP server: @McpTool / @McpResource annotations, Streamable HTTP transport (SSE deprecated) → [Tool calling & MCP servers in Spring AI](tracks/java-spring-ai/spring-ai-tools-mcp.md) · [resource](https://spring.io/blog/2026/06/12/spring-ai-2-0-0-GA-available-now/) <small>`w10-java-1`</small>
-- [ ] **Communication** · 30 min · Idioms & phrasal verbs: Vision: north star, the big picture → [Week 10 drills · day 4](tracks/communication/drills/week-10.md#day-4) <small>`w10-comm-4`</small>
+- [ ] **System Design** · 45 min · Batch vs stream pipelines: Lambda vs Kappa, windowing, late data — for ingesting incident streams into the RAG index → [Batch & stream data pipelines](tracks/system-design/data-pipelines.md) <small>`w10-sd-2`</small>
+- [ ] **DSA** · 25 min · Kth Largest Element in a Stream + Last Stone Weight → [Heap / priority queue](tracks/dsa/heap.md) · [resource](https://neetcode.io) <small>`w10-dsa-4`</small>
+- [ ] **Python** · 20 min · Rep: FastAPI BackgroundTasks vs a real queue for long agent runs — implement 202 + status polling → [FastAPI for production](tracks/python/fastapi-production.md) <small>`w10-py-3`</small>
+- [ ] **Communication** · 30 min · Writing: Writing engineering strategy → [Week 10 drills · day 5](tracks/communication/drills/week-10.md#day-5) <small>`w10-comm-5`</small>
 
 *8 unfinished task(s) from the last 7 days — see [Today](today.md).*
