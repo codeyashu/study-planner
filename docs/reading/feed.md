@@ -5,66 +5,65 @@ generated: true
 
 # Today's feed
 
-!!! info "40 items from the last 72 h · built Fri 04 Dec 2026 06:50 IST"
+!!! info "39 items from the last 72 h · built Sat 05 Dec 2026 13:44 IST"
     Auto-aggregated from [data/feeds.yml](https://github.com/codeyashu/study-planner/blob/main/data/feeds.yml). Skim titles; open at most 3. The curated picks live in the [digest](../digest/index.md).
 
 ## AI engineering
 
+- [Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/) — *Simon Willison* · 05 Dec 11:44
+- [(AINews) Anthropic joins OpenAI and MAI to shows its Pretraining Curve.](https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/) — *Latent Space* · 05 Dec 08:23
+- [Talk Python: Hello Python 3.15, now we can use 3.11](https://simonwillison.net/2026/Dec/4/talk-python/) — *Simon Willison* · 05 Dec 05:24
+- [Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/4/datasette-lite/) — *Simon Willison* · 05 Dec 05:04
+- [Inside Ode with Anthropic's $1.5B AI Services Bet / Eddie Siegel & Hugh Wimberly](https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/) — *Latent Space* · 05 Dec 01:18
+- [November sponsors-only newsletter](https://simonwillison.net/2026/Dec/4/november/) — *Simon Willison* · 05 Dec 00:18
+- [Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt](https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/) — *Latent Space* · 04 Dec 23:54
+- [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — *OpenAI News* · 04 Dec 21:30
+- [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — *Hugging Face Blog* · 04 Dec 21:00
+- [Welcome Qwen 4: Cutting-edge intelligence on-device](https://huggingface.co/blog/qwen4) — *Hugging Face Blog* · 04 Dec 05:30
+- [Sierra completes 3 months of work in 2 days with Codex](https://openai.com/business/customer-stories/sierra-internal-ai-codex) — *OpenAI News* · 04 Dec 05:30
+- [Qwen 4 🤖, Cognition hits $78B 💰, Anthropic’s honeytokens 🍯](https://tldr.tech/ai/2026-12-04) — *TLDR AI* · 04 Dec 05:30
 - [Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/) — *Simon Willison* · 04 Dec 05:29
 - [datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/) — *Simon Willison* · 04 Dec 00:34
 - [Molmo 3: Bringing 3D understanding and grounding to an open vision-language model](https://huggingface.co/blog/allenai/molmo3) — *Hugging Face Blog* · 03 Dec 21:25
 - [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit) — *OpenAI News* · 03 Dec 19:30
-- [How we measure alignment](https://openai.com/index/how-we-measure-alignment) — *OpenAI News* · 03 Dec 17:30
-- [Pillsbury is rethinking access to its collective legal knowledge](https://openai.com/business/customer-stories/pillsbury) — *OpenAI News* · 03 Dec 13:30
-- [(AINews) NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now](https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/) — *Latent Space* · 03 Dec 11:33
-- [Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/) — *Simon Willison* · 03 Dec 10:36
-- [VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs](https://huggingface.co/blog/qvac/visionpsy2-blog) — *Hugging Face Blog* · 03 Dec 10:31
-- [🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant](https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/) — *Latent Space* · 03 Dec 07:45
 - [Gemini 4 Live 🎙️, Jeff Dean’s $1.2B raise 💰, MCP filesystems 🌐](https://tldr.tech/ai/2026-12-03) — *TLDR AI* · 03 Dec 05:30
-- [Datasette Charts: Datasette Advent Day 2](https://simonwillison.net/2026/Dec/2/datasette-charts/) — *Simon Willison* · 03 Dec 05:29
-- [datasette 1.0a47](https://simonwillison.net/2026/Dec/2/datasette/) — *Simon Willison* · 03 Dec 01:39
 - [Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions](https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model) — *Interconnects* · 03 Dec 01:26
-- [EVA-Bench Goes Multilingual: What English Scores Don't Tell You](https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual) — *Hugging Face Blog* · 02 Dec 20:36
-- [(AINews) Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?](https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/) — *Latent Space* · 02 Dec 05:32
-- [Amazon Ergo 🏋️, Nemotron 4 ⚙️, state of post-training 🧠](https://tldr.tech/ai/2026-12-02) — *TLDR AI* · 02 Dec 05:30
-- [Large CSV imports in Datasette (Datasette Advent Day 1)](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/) — *Simon Willison* · 02 Dec 05:29
-- [How do you know what to ask AI](https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai) — *Ben's Bites* · 01 Dec 19:33
-- [A Software Factory Doubled My Claude Code Bill](https://www.decodingai.com/p/inngest-vs-langchain-coding-agents-benchmark) — *Decoding AI* · 01 Dec 11:31
 
 ## System design
 
+- [We're hiring at ByteByteGo](https://blog.bytebytego.com/p/were-hiring-at-bytebytego) — *ByteByteGo* · 04 Dec 21:32
 - [Workflows and Durable Execution: Beyond Request-Response](https://blog.bytebytego.com/p/workflows-and-durable-execution-beyond) — *ByteByteGo* · 03 Dec 22:00
 - [System Design Interview Question: Design a Distributed Key-Value Store](https://newsletter.systemdesign.one/p/key-value-store-system-design) — *System Design Newsletter (Neo Kim)* · 03 Dec 17:56
-- [How LLMs See a Picture](https://blog.bytebytego.com/p/how-llms-see-a-picture) — *ByteByteGo* · 02 Dec 22:00
 
 ## Architecture
 
-- [Devframe: A Framework-Neutral Foundation for Pluggable DevTools](https://www.infoq.com/news/2026/12/devframe-dev-tools/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 04 Dec 00:14
-- [DigitalOcean MicroVMs Simplify Agentic Workflows with Isolated, Resumable Virtual Machines](https://www.infoq.com/news/2026/12/digitalocean-microvms/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 03 Dec 18:30
-- [Looks Good to Me: Why Judging AI Output Takes Knowledge of Your Own](https://www.infoq.com/news/2026/12/judging-ai-output/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 03 Dec 17:08
-- [Article: Beyond Pass Rate: Scoring AI Test Automation on Reliability, Perception, and Intent](https://www.infoq.com/articles/scoring-ai-test-automation/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 03 Dec 14:30
+- [Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm](https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 05 Dec 11:12
+- [Firefox 159 Enables CSS Scroll-Driven Animations, Completing Baseline Support Across Major Browsers](https://www.infoq.com/news/2026/12/firefox-159-scroll-animations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 04 Dec 21:11
+- [Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags](https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 04 Dec 20:03
+- [CircleCI Expands Smarter Testing to Reduce CI/CD Costs and Accelerate AI-Driven Development](https://www.infoq.com/news/2026/12/circleci-ai-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 04 Dec 17:30
 
 ## Python
 
-- [What You Need to Know to Manage Users in Django Admin](https://realpython.com/manage-users-in-django-admin/) — *Real Python* · 03 Dec 19:30
-- [Iterators and Iterables in Python: Run Efficient Iterations](https://realpython.com/python-iterators-iterables/) — *Real Python* · 03 Dec 19:30
+- [Amazon Releases a Giant Coding AI That Anyone Can Download](https://realpython.com/ai-news-weekly-2026-12-04/) — *Real Python* · 04 Dec 19:30
+- [The Real Python Podcast – Episode #321: Exploring Positron: Data Science Focused IDE](https://realpython.com/podcasts/rpp/321/) — *Real Python* · 04 Dec 17:30
 
 ## Career & leadership
 
+- [Community Wisdom – December 2026](https://refactoring.fm/p/community-wisdom-december-2026) — *Refactoring (Luca Rossi)* · 04 Dec 16:32
 - [The Pulse: new gig offers devs $150-$250p/h to train AI models](https://newsletter.pragmaticengineer.com/p/the-pulse-new-gig-offers-devs-150) — *The Pragmatic Engineer* · 03 Dec 22:50
 - [How Ramp builds with AI](https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai) — *The Pragmatic Engineer* · 02 Dec 22:26
 - [We are (still) not giving agents good context](https://refactoring.fm/p/we-are-still-not-giving-agents-good) — *Refactoring (Luca Rossi)* · 02 Dec 16:31
 
 ## News
 
-- [NixOS 26.11](https://nixos.org/blog/announcements/2026/nixos-2611/) — *Hacker News (best)* · 04 Dec 00:54
-- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) — *Hacker News (best)* · 03 Dec 23:02
-- [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) — *Hacker News (best)* · 03 Dec 22:50
-- [Laravel for COBOL](https://github.com/pihedy/laravel-cobol) — *Hacker News (best)* · 03 Dec 22:07
-- [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) — *Hacker News (best)* · 03 Dec 21:52
-- [MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model](https://github.com/MiniMax-AI/MiniMax-M4) — *Hacker News (best)* · 03 Dec 21:22
-- [Adobe Acrobat Pro 2020 perpetual license no longer supported](https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778) — *Hacker News (best)* · 03 Dec 21:10
-- [Bayer's 'Feed a Bee' campaign was used to fight bee protections](https://www.grilled.media/feed-a-bee/) — *Hacker News (best)* · 03 Dec 20:13
+- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/) — *Hacker News (best)* · 05 Dec 06:02
+- [I just heard from a reliable source that ECC P-256 was broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) — *Hacker News (best)* · 05 Dec 02:55
+- [Into which trinitarian heresy hath ye fallen?](https://blesswrong.com) — *Hacker News (best)* · 04 Dec 23:18
+- [Did AI rediscover a cryptographic attack NSA had known since 2015?](https://an.dywa.ng/ecc.html) — *Hacker News (best)* · 04 Dec 21:30
+- [CleanYourTV: Remove Ads and Bloat from Android TV and Google TV](https://cleanyour.tv) — *Hacker News (best)* · 04 Dec 21:14
+- [Richest 0.01% of Americans now hold more than in 1929](https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j) — *Hacker News (best)* · 04 Dec 20:07
+- [Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)](https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/) — *Hacker News (best)* · 04 Dec 19:05
+- [Why aren't we working less?](https://teodordermendzhiev.com/writing/why-arent-we-working-less/) — *Hacker News (best)* · 04 Dec 18:51
 
 ??? warning "Feeds that failed this run"
 

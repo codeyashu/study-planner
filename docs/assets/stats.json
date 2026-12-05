@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-04",
+ "generated": "2026-12-05",
  "start": "2026-09-26",
  "end": "2027-03-28",
  "current_week": 10,
  "total": {
   "planned": 715,
-  "due": 274,
+  "due": 278,
   "done": 0,
-  "behind": 274
+  "behind": 278
  },
  "streak": 0,
  "longest_streak": 0,
@@ -15,7 +15,7 @@
   "agentic-ai": {
    "label": "Agentic AI",
    "planned": 79,
-   "due": 30,
+   "due": 31,
    "done": 0,
    "minutes_done": 0
   },
@@ -29,7 +29,7 @@
   "dsa": {
    "label": "DSA",
    "planned": 133,
-   "due": 52,
+   "due": 53,
    "done": 0,
    "minutes_done": 0
   },
@@ -50,7 +50,7 @@
   "java-spring-ai": {
    "label": "Java/Spring AI",
    "planned": 52,
-   "due": 19,
+   "due": 20,
    "done": 0,
    "minutes_done": 0
   },
@@ -64,7 +64,7 @@
   "communication": {
    "label": "Communication",
    "planned": 188,
-   "due": 74,
+   "due": 75,
    "done": 0,
    "minutes_done": 0
   },
