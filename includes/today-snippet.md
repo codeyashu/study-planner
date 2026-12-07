@@ -1,9 +1,8 @@
-**Day 72 · Week 10 — MCP + Pydantic AI sub-agents** · 195 min
+**Day 73 · Week 11 — Durable execution, HITL, multi-agent** · 120 min
 
-- [ ] **System Design** · 45 min · Written design: chat/messaging system — delivery guarantees, ordering, presence, fan-out, storage (cf. Discord's message store) → [Chat / messaging system](tracks/system-design/case-studies/chat-system.md) <small>`w10-sd-3`</small>
-- [ ] **Architecture** · 30 min · Write ADR 010 for capstone: incident timeline as append-only event log with read projection (vs CRUD) → [CQRS & event sourcing](tracks/architecture/cqrs-event-sourcing.md) · [resource](https://adr.github.io) <small>`w10-arch-2`</small>
-- [ ] **Staff+** · 30 min · Artifact: influence plan — adoption path for an agentic ops tool at work: allies, skeptics, pre-wiring, pilot, success metric → [Influence without authority & alignment](tracks/staff-skills/influence-without-authority.md) · [resource](https://noidea.dog/staff-resources) <small>`w10-staff-1`</small>
-- [ ] **Communication** · 30 min · Soft skills + weekly review: Negotiating trade-offs → [Week 10 drills · day 7](tracks/communication/drills/week-10.md#day-7) <small>`w10-comm-7`</small>
-- [ ] **Review** · 60 min · Explain-it-back: MCP transports + auth model; flashcards on retries/backoff and tries → [Model Context Protocol (MCP)](tracks/agentic-ai/mcp.md) <small>`w10-rev-1`</small>
+- [ ] **System Design** · 45 min · Circuit breakers, bulkheads, load shedding, timeouts hierarchy — apply to tool calls and LLM providers → [Reliability: retries, backoff, circuit breakers, bulkheads](tracks/system-design/reliability-patterns.md) <small>`w11-sd-1`</small>
+- [ ] **DSA** · 25 min · Kth Largest Element in an Array (quickselect vs heap) → [Heap / priority queue](tracks/dsa/heap.md) · [resource](https://neetcode.io) <small>`w11-dsa-1`</small>
+- [ ] **Python** · 20 min · Rep: uv workspaces monorepo — orchestrator, mcp-server, evals as members → [Packaging, project layout & monorepos](tracks/python/packaging-project-structure.md) · [resource](https://docs.astral.sh/uv/) <small>`w11-py-1`</small>
+- [ ] **Communication** · 30 min · Grammar: Advanced articles and the zero article with abstract nouns → [Week 11 drills · day 1](tracks/communication/drills/week-11.md#day-1) <small>`w11-comm-1`</small>
 
 *8 unfinished task(s) from the last 7 days — see [Today](today.md).*
