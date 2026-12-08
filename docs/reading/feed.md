@@ -5,40 +5,41 @@ generated: true
 
 # Today's feed
 
-!!! info "30 items from the last 72 h · built Mon 07 Dec 2026 14:16 IST"
+!!! info "30 items from the last 72 h · built Tue 08 Dec 2026 16:37 IST"
     Auto-aggregated from [data/feeds.yml](https://github.com/codeyashu/study-planner/blob/main/data/feeds.yml). Skim titles; open at most 3. The curated picks live in the [digest](../digest/index.md).
 
 ## AI engineering
 
+- [(AINews) Top 100 Papers of 2026 and  NeurIPS 2026 field report](https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/) — *Latent Space* · 08 Dec 09:56
+- [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) — *Hugging Face Blog* · 08 Dec 05:30
+- [The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/) — *Simon Willison* · 08 Dec 05:27
+- [🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs](https://latent.space/p/multiply/) — *Latent Space* · 08 Dec 04:14
+- [RSI's human factors](https://www.interconnects.ai/p/rsis-human-factors) — *Interconnects* · 08 Dec 03:31
+- [A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/) — *Simon Willison* · 08 Dec 03:16
+- [datasette-llm 0.3a0](https://simonwillison.net/2026/Dec/7/datasette-llm-2/) — *Simon Willison* · 07 Dec 12:33
 - [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) — *Simon Willison* · 07 Dec 11:03
+- [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) — *Hugging Face Blog* · 07 Dec 05:30
+- [Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻](https://tldr.tech/ai/2026-12-07) — *TLDR AI* · 07 Dec 05:30
 - [The Case for AI Systems Engineering](https://latent.space/p/aisys/) — *Latent Space* · 07 Dec 03:22
 - [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/) — *Simon Willison* · 07 Dec 03:10
-- [NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026](https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/) — *Latent Space* · 06 Dec 11:07
 - [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)](https://simonwillison.net/2026/Dec/5/datasette-agent/) — *Simon Willison* · 06 Dec 05:27
-- [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/) — *Simon Willison* · 06 Dec 04:42
-- [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/) — *Simon Willison* · 05 Dec 23:43
-- [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography) — *OpenAI News* · 05 Dec 14:30
-- [Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/) — *Simon Willison* · 05 Dec 11:44
-- [(AINews) Anthropic joins OpenAI and MAI to shows its Pretraining Curve.](https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/) — *Latent Space* · 05 Dec 08:23
-- [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government) — *OpenAI News* · 04 Dec 21:30
-- [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) — *Hugging Face Blog* · 04 Dec 21:00
 
 ## System design
 
+- [What Is Machine Unlearning And How It Works](https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how) — *ByteByteGo* · 07 Dec 22:01
 - [EP235: Classic RAG, GraphRAG & Agentic RAG](https://blog.bytebytego.com/p/ep235-classic-rag-graphrag-and-agentic) — *ByteByteGo* · 05 Dec 22:00
-- [We're hiring at ByteByteGo](https://blog.bytebytego.com/p/were-hiring-at-bytebytego) — *ByteByteGo* · 04 Dec 21:32
 
 ## Architecture
 
-- [AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys](https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 07 Dec 13:21
-- [Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces](https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 07 Dec 12:09
-- [AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights](https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 07 Dec 01:37
-- [Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing](https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 06 Dec 23:40
+- [Article Series: Engineering on Shifting Ground: Building Dependable AI Systems](https://www.infoq.com/articles/engineering-shifting-ground-article-series/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 08 Dec 15:30
+- [Article: Dependable Decisions from Probabilistic Components: Distributional Guarantees and Sealed Decision Manifests](https://www.infoq.com/articles/dependable-ai-sealed-decision-manifests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 08 Dec 15:00
+- [Amazon API Gateway Adds API Portal to Discover APIs and AI Endpoints](https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 08 Dec 14:44
+- [Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes](https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 07 Dec 21:53
 
 ## Python
 
-- [The Ultimate List of Python YouTube Channels](https://realpython.com/python-youtube-channels/) — *Real Python* · 06 Dec 19:30
-- [Common Python Data Structures (Guide)](https://realpython.com/python-data-structures/) — *Real Python* · 06 Dec 19:30
+- [Qwen4 35B A3B Draws a Python Reading a Book](https://realpython.com/ai-benchmark-qwen4-35b-a3b/) — *Real Python* · 07 Dec 19:30
+- [Python Gets a ?? Operator and Other Python News for December 2026](https://realpython.com/python-news-december-2026/) — *Real Python* · 07 Dec 19:30
 
 ## Java / Spring
 
@@ -46,18 +47,17 @@ generated: true
 
 ## Career & leadership
 
-- [Community Wisdom – December 2026](https://refactoring.fm/p/community-wisdom-december-2026) — *Refactoring (Luca Rossi)* · 04 Dec 16:32
+- [Hard conversations, pairing, and readings!](https://refactoring.fm/p/hard-conversations-pairing-and-readings) — *Refactoring (Luca Rossi)* · 07 Dec 16:31
 
 ## News
 
-- [Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single](https://chetaslua.github.io/pelican-ride/) — *Hacker News (best)* · 07 Dec 09:11
-- [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html) — *Hacker News (best)* · 07 Dec 07:28
-- [Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495) — *Hacker News (best)* · 07 Dec 04:23
-- [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) — *Hacker News (best)* · 07 Dec 01:59
-- [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi) — *Hacker News (best)* · 07 Dec 01:51
-- [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) — *Hacker News (best)* · 06 Dec 21:50
-- [Making open-source models reliable research assistants for mathematicians](https://hy.tencent.ai/research/hymath?langVersion=en) — *Hacker News (best)* · 06 Dec 21:34
-- [OpenAI's CFO reveals "$3B ad run rate" was annualized off one day](https://twitter.com/ns123abc/status/2128911006709457268) — *Hacker News (best)* · 06 Dec 20:16
+- [Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](https://twitter.com/__alpoge__/status/2130080183470411888) — *Hacker News (best)* · 08 Dec 05:04
+- [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) — *Hacker News (best)* · 08 Dec 02:36
+- [Cohere Transcribe 2: Open-Weight Speech Recognition](https://cohere.com/blog/transcribe-2) — *Hacker News (best)* · 08 Dec 01:19
+- [Show HN: I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/) — *Hacker News (best)* · 08 Dec 00:41
+- [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) — *Hacker News (best)* · 08 Dec 00:16
+- [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/) — *Hacker News (best)* · 07 Dec 22:30
+- [Small acts of kindness matter more than you think (2023)](https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap) — *Hacker News (best)* · 07 Dec 22:14
 
 ??? warning "Feeds that failed this run"
 
