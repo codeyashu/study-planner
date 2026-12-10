@@ -1,8 +1,7 @@
-**Day 75 · Week 11 — Durable execution, HITL, multi-agent** · 120 min
+**Day 76 · Week 11 — Durable execution, HITL, multi-agent** · 120 min
 
-- [ ] **DSA** · 25 min · Design Twitter + Find Median from Data Stream → [Heap / priority queue](tracks/dsa/heap.md) · [resource](https://neetcode.io) <small>`w11-dsa-3`</small>
-- [ ] **Architecture** · 45 min · Enterprise integration patterns: channels, content-based router, aggregator, idempotent receiver — relate to MCP/A2A → [Enterprise integration patterns](tracks/architecture/integration-patterns.md) <small>`w11-arch-1`</small>
-- [ ] **Python** · 20 min · Rep: anyio/pytest-asyncio tests for the interrupt/resume flow → [Testing: pytest, fixtures, Hypothesis, testcontainers](tracks/python/testing-pytest.md) <small>`w11-py-2`</small>
-- [ ] **Communication** · 30 min · Speaking drill: Clarity on calls and video: pacing, signposting → [Week 11 drills · day 3](tracks/communication/drills/week-11.md#day-3) <small>`w11-comm-3`</small>
+- [ ] **Agentic AI** · 60 min · Multi-agent systems: supervisor vs swarm vs hierarchical; failure modes (loops, context loss, cost blow-up) — decide if capstone needs >1 agent → [Multi-agent systems: when, how, and failure modes](tracks/agentic-ai/multi-agent-systems.md) · [resource](https://www.anthropic.com/engineering/building-effective-agents) <small>`w11-ai-2`</small>
+- [ ] **Java/Spring AI** · 30 min · Finish Spring AI MCP server: OAuth-ready config, tool schemas, integration test from the Python LangGraph client → [Tool calling & MCP servers in Spring AI](tracks/java-spring-ai/spring-ai-tools-mcp.md) <small>`w11-java-1`</small>
+- [ ] **Communication** · 30 min · Idioms & phrasal verbs: Escalation phrasal verbs: flag up, push back, loop in → [Week 11 drills · day 4](tracks/communication/drills/week-11.md#day-4) <small>`w11-comm-4`</small>
 
 *8 unfinished task(s) from the last 7 days — see [Today](today.md).*

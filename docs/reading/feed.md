@@ -5,65 +5,69 @@ generated: true
 
 # Today's feed
 
-!!! info "42 items from the last 72 h · built Wed 09 Dec 2026 17:20 IST"
+!!! info "42 items from the last 72 h · built Thu 10 Dec 2026 20:14 IST"
     Auto-aggregated from [data/feeds.yml](https://github.com/codeyashu/study-planner/blob/main/data/feeds.yml). Skim titles; open at most 3. The curated picks live in the [digest](../digest/index.md).
 
 ## AI engineering
 
+- [Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double](https://latent.space/p/decision-models-security/) — *Latent Space* · 10 Dec 19:30
+- [Honoring human rights defenders](https://openai.com/index/honoring-human-rights-defenders) — *OpenAI News* · 10 Dec 19:30
+- [QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU](https://huggingface.co/blog/qvac/transcribepsy2) — *Hugging Face Blog* · 10 Dec 14:48
+- [Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/) — *Simon Willison* · 10 Dec 13:05
+- [(AINews) The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews](https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/) — *Latent Space* · 10 Dec 10:14
+- [PSF Fundraiser campaign for 2026](https://simonwillison.net/2026/Dec/10/donate/) — *Simon Willison* · 10 Dec 07:09
+- [Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations](https://huggingface.co/blog/evaleval-eu-ai-office) — *Hugging Face Blog* · 10 Dec 05:30
+- [Claude Explore 🤖, Midjourney v9 🖼️, Gemini agents 🌐](https://tldr.tech/ai/2026-12-10) — *TLDR AI* · 10 Dec 05:30
+- [Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)](https://simonwillison.net/2026/Dec/9/running-local-llms/) — *Simon Willison* · 10 Dec 05:26
+- [datasette-llama-server-mac 1.1.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/) — *Simon Willison* · 10 Dec 04:28
+- [datasette-llama-server 0.1a0](https://simonwillison.net/2026/Dec/9/datasette-llama-server/) — *Simon Willison* · 10 Dec 04:19
+- [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx) — *Hugging Face Blog* · 10 Dec 00:44
+- [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](https://openai.com/index/violence-interventions-in-chatgpt) — *OpenAI News* · 09 Dec 23:30
+- [How Mazda and OpenAI are rethinking automotive design with Astra](https://openai.com/index/mazda-openai-automotive-design-astra) — *OpenAI News* · 09 Dec 21:30
+- [(AINews) Nano Banana 3: Editability is All You Need](https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/) — *Latent Space* · 09 Dec 17:37
 - [datasette 1.0a48](https://simonwillison.net/2026/Dec/9/datasette/) — *Simon Willison* · 09 Dec 11:22
-- [dbshare.town publishes SQLite databases via AT Protocol and Bluesky](https://simonwillison.net/2026/Dec/9/dbshare-town/) — *Simon Willison* · 09 Dec 09:31
-- [The Datasette JSON API (Datasette Advent Day 8)](https://simonwillison.net/2026/Dec/8/the-datasette-json-api/) — *Simon Willison* · 09 Dec 05:28
-- [Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/) — *Simon Willison* · 09 Dec 04:08
-- [SPECTER3: Embeddings for scientific search and patent retrieval](https://huggingface.co/blog/allenai/specter3) — *Hugging Face Blog* · 09 Dec 01:36
-- [Quoting Anthropic](https://simonwillison.net/2026/Dec/8/anthropic/) — *Simon Willison* · 09 Dec 00:47
-- [Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai) — *OpenAI News* · 08 Dec 23:30
-- [⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify](https://latent.space/p/apify/) — *Latent Space* · 08 Dec 21:30
-- [How Web Time Travel Helps Post-Train Models in Forecasting](https://latent.space/p/time-travel/) — *Latent Space* · 08 Dec 20:30
+- [Nano Banana 3 🍌, Muse Ember 1.1 🔥, State of AI 📊](https://tldr.tech/ai/2026-12-09) — *TLDR AI* · 09 Dec 05:30
 - [I dunno why I make some things](https://www.bensbites.com/p/i-dunno-why-i-make-some-things) — *Ben's Bites* · 08 Dec 19:32
 - [Building at the Frontier of Recommendation Systems](https://www.decodingai.com/p/recommendation-system-games) — *Decoding AI* · 08 Dec 17:31
-- [Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) — *OpenAI News* · 08 Dec 13:30
-- [Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access) — *OpenAI News* · 08 Dec 10:30
-- [(AINews) Top 100 Papers of 2026 and  NeurIPS 2026 field report](https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/) — *Latent Space* · 08 Dec 09:56
-- [datasette 0.65.7](https://simonwillison.net/2026/Dec/8/datasette/) — *Simon Willison* · 08 Dec 09:04
-- [Post-quantum SSH on the Hub](https://huggingface.co/blog/ssh-post-quantum) — *Hugging Face Blog* · 08 Dec 05:30
-- [Stealth GPT 6.3 🤫, Grok Bot multiplayer 🤝, Cohere Transcribe 2 🎙️](https://tldr.tech/ai/2026-12-08) — *TLDR AI* · 08 Dec 05:30
 - [RSI's human factors](https://www.interconnects.ai/p/rsis-human-factors) — *Interconnects* · 08 Dec 03:31
-- [Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI](https://importai.substack.com/p/import-ai-484-semi-autonomous-ai) — *Import AI* · 07 Dec 19:32
-- [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) — *Hugging Face Blog* · 07 Dec 05:30
-- [Gemini growth 📈, Anthropic OpenAI cryptography 🔒, harness bitter lesson 👨‍💻](https://tldr.tech/ai/2026-12-07) — *TLDR AI* · 07 Dec 05:30
 
 ## System design
 
+- [16 AI Engineering Concepts For Software Engineers](https://newsletter.systemdesign.one/p/advanced-ai-concepts-for-software-engineers) — *System Design Newsletter (Neo Kim)* · 10 Dec 19:39
+- [How Spotify Used Portal to Reduce Claude Code Tokens by 90%](https://blog.bytebytego.com/p/how-spotify-used-portal-to-reduce) — *ByteByteGo* · 09 Dec 22:01
 - [How Can a Small LLM Outsmart a Bigger Model](https://blog.bytebytego.com/p/how-can-a-small-llm-outsmart-a-bigger) — *ByteByteGo* · 08 Dec 22:00
 - [How LLM Inference Works at Scale](https://newsletter.systemdesign.one/p/how-llm-inference-works-at-scale) — *System Design Newsletter (Neo Kim)* · 08 Dec 19:44
 - [Correct Software II: What Went Wrong](http://brooker.co.za/blog/2026/12/08/incorrectness.html) — *Marc Brooker* · 08 Dec 05:30
-- [What Is Machine Unlearning And How It Works](https://blog.bytebytego.com/p/what-is-machine-unlearning-and-how) — *ByteByteGo* · 07 Dec 22:01
 
 ## Architecture
 
-- [How Uber Tests Whether Agent Skills Improve Results](https://www.infoq.com/news/2026/12/uber-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 09 Dec 17:10
-- [Presentation: Evolving Wise Architecture to Power a Global Account](https://www.infoq.com/presentations/wise-microservices-architecture-evolution-modularity/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 09 Dec 16:30
-- [Article: Turning Your Android App Into a Tool for AI Agents with AppFunctions](https://www.infoq.com/articles/android-appfunctions-agent-interface/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 09 Dec 14:30
-- [Laravel for Rust in Public Beta with Async Runtime and Compile-Time Safety](https://www.infoq.com/news/2026/12/laravel-rust-beta/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 09 Dec 12:14
+- [Preact 11 Reaches Stable with Finalised Migration Path and Expanded preact/compat Surface](https://www.infoq.com/news/2026/12/preact-11-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 10 Dec 18:55
+- [How Software Developers Can Invest in Fundamentals to Grow and Remain Effective](https://www.infoq.com/news/2026/12/software-developers-fundamentals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 10 Dec 17:06
+- [Cloudflare Lets Websites Expose a Search Endpoint for AI Agents](https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 10 Dec 13:59
+- [Hugging Face Introduces Container Repos to Host OCI Images Alongside Models](https://www.infoq.com/news/2026/12/huggingface-container-repos/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 09 Dec 23:25
 
 ## Python
 
-- [Interactive Data Visualization in Python With Bokeh](https://realpython.com/python-data-visualization-bokeh/) — *Real Python* · 08 Dec 19:30
-- [Python import: Advanced Techniques and Tips](https://realpython.com/python-import/) — *Real Python* · 08 Dec 19:30
+- [NiceGUI: A Browser Frontend for Your Python Code](https://realpython.com/nicegui/) — *Real Python* · 10 Dec 19:30
+- [Quiz: Unicode & Character Encodings in Python: A Painless Guide](https://realpython.com/quizzes/python-encodings-guide/) — *Real Python* · 10 Dec 17:30
 
 ## Career & leadership
 
+- [Building a bare-metal cloud provider with 48 people: Railway](https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider) — *The Pragmatic Engineer* · 09 Dec 21:57
 - [How AI is changing CI/CD](https://refactoring.fm/p/how-ai-is-changing-cicd) — *Refactoring (Luca Rossi)* · 09 Dec 16:31
 - [What’s a “software factory” anyway?](https://newsletter.pragmaticengineer.com/p/what-is-a-software-factory) — *The Pragmatic Engineer* · 08 Dec 22:29
-- [Hard conversations, pairing, and readings!](https://refactoring.fm/p/hard-conversations-pairing-and-readings) — *Refactoring (Luca Rossi)* · 07 Dec 16:31
 
 ## News
 
-- [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal) — *Hacker News (best)* · 09 Dec 09:00
-- [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa) — *Hacker News (best)* · 09 Dec 02:28
-- [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) — *Hacker News (best)* · 09 Dec 01:27
-- [Vega](https://www.nianticspatial.com/blog/vega) — *Hacker News (best)* · 09 Dec 00:49
-- [Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations](https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380) — *Hacker News (best)* · 08 Dec 23:39
-- [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) — *Hacker News (best)* · 08 Dec 22:33
-- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) — *Hacker News (best)* · 08 Dec 22:30
-- [The EU is sneaking Chat Control through the backdoor](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance) — *Hacker News (best)* · 08 Dec 22:29
+- [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug/) — *Hacker News (best)* · 10 Dec 17:41
+- [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) — *Hacker News (best)* · 10 Dec 15:40
+- [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid) — *Hacker News (best)* · 10 Dec 10:09
+- [A bill to provide for federal oversight of frontier AI (pdf)](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) — *Hacker News (best)* · 10 Dec 09:54
+- [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/) — *Hacker News (best)* · 10 Dec 02:59
+- [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) — *Hacker News (best)* · 10 Dec 02:46
+- [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394) — *Hacker News (best)* · 10 Dec 01:25
+- [Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say](https://twitter.com/i/trending/2130681329087906197) — *Hacker News (best)* · 10 Dec 00:13
+
+??? warning "Feeds that failed this run"
+
+    - **Import AI** — `HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed`
