@@ -1,7 +1,8 @@
-**Day 76 · Week 11 — Durable execution, HITL, multi-agent** · 120 min
+**Day 77 · Week 11 — Durable execution, HITL, multi-agent** · 120 min
 
-- [ ] **Agentic AI** · 60 min · Multi-agent systems: supervisor vs swarm vs hierarchical; failure modes (loops, context loss, cost blow-up) — decide if capstone needs >1 agent → [Multi-agent systems: when, how, and failure modes](tracks/agentic-ai/multi-agent-systems.md) · [resource](https://www.anthropic.com/engineering/building-effective-agents) <small>`w11-ai-2`</small>
-- [ ] **Java/Spring AI** · 30 min · Finish Spring AI MCP server: OAuth-ready config, tool schemas, integration test from the Python LangGraph client → [Tool calling & MCP servers in Spring AI](tracks/java-spring-ai/spring-ai-tools-mcp.md) <small>`w11-java-1`</small>
-- [ ] **Communication** · 30 min · Idioms & phrasal verbs: Escalation phrasal verbs: flag up, push back, loop in → [Week 11 drills · day 4](tracks/communication/drills/week-11.md#day-4) <small>`w11-comm-4`</small>
+- [ ] **System Design** · 45 min · Distributed job scheduler: leases, at-least-once execution, cron fan-out, dedupe — sketch + read notes → [Distributed job scheduler](tracks/system-design/case-studies/job-scheduler.md) <small>`w11-sd-2`</small>
+- [ ] **DSA** · 25 min · Subsets → [Backtracking](tracks/dsa/backtracking.md) · [resource](https://neetcode.io) <small>`w11-dsa-4`</small>
+- [ ] **Python** · 20 min · Rep: DuckDB over Langfuse trace exports to find slowest nodes → [Data tooling: Polars, DuckDB, Arrow](tracks/python/data-tooling.md) <small>`w11-py-3`</small>
+- [ ] **Communication** · 30 min · Writing: Escalation emails → [Week 11 drills · day 5](tracks/communication/drills/week-11.md#day-5) <small>`w11-comm-5`</small>
 
 *8 unfinished task(s) from the last 7 days — see [Today](today.md).*
