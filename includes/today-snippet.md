@@ -1,8 +1,8 @@
-**Day 77 · Week 11 — Durable execution, HITL, multi-agent** · 120 min
+**Day 78 · Week 11 — Durable execution, HITL, multi-agent** · 210 min
 
-- [ ] **System Design** · 45 min · Distributed job scheduler: leases, at-least-once execution, cron fan-out, dedupe — sketch + read notes → [Distributed job scheduler](tracks/system-design/case-studies/job-scheduler.md) <small>`w11-sd-2`</small>
-- [ ] **DSA** · 25 min · Subsets → [Backtracking](tracks/dsa/backtracking.md) · [resource](https://neetcode.io) <small>`w11-dsa-4`</small>
-- [ ] **Python** · 20 min · Rep: DuckDB over Langfuse trace exports to find slowest nodes → [Data tooling: Polars, DuckDB, Arrow](tracks/python/data-tooling.md) <small>`w11-py-3`</small>
-- [ ] **Communication** · 30 min · Writing: Escalation emails → [Week 11 drills · day 5](tracks/communication/drills/week-11.md#day-5) <small>`w11-comm-5`</small>
+- [ ] **Agentic AI** · 120 min · Capstone build: HITL approval node before create_ticket (interrupt → approve via API → resume from checkpoint) calling the Spring AI MCP server; kill/restart mid-run to prove durability → [Durable execution & human-in-the-loop](tracks/agentic-ai/durable-execution-hitl.md) <small>`w11-ai-3`</small>
+- [ ] **DSA** · 30 min · Combination Sum → [Backtracking](tracks/dsa/backtracking.md) · [resource](https://neetcode.io) <small>`w11-dsa-5`</small>
+- [ ] **Java/Spring AI** · 30 min · Spring AI agentic patterns: chain, routing, orchestrator-workers examples — port one to the Java service → [Agentic patterns with Spring AI](tracks/java-spring-ai/spring-ai-agents.md) · [resource](https://github.com/spring-ai-community/awesome-spring-ai) <small>`w11-java-2`</small>
+- [ ] **Communication** · 30 min · Record & shadow: Clarity on calls and video: pacing, signposting → [Week 11 drills · day 6](tracks/communication/drills/week-11.md#day-6) <small>`w11-comm-6`</small>
 
 *8 unfinished task(s) from the last 7 days — see [Today](today.md).*
