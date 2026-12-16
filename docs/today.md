@@ -38,4 +38,4 @@ Latest: **Day −1 — Orientation: the 2026 landscape in five reads** — read 
 3. Answer 3 questions from today's topic out loud (explain-it-back).
 4. Tick boxes in today's GitHub issue *Day N* and close it — progress syncs automatically.
 
-<small>Generated 2026-12-15 19:45 UTC by `scripts/gen_today.py`.</small>
+<small>Generated 2026-12-16 11:51 UTC by `scripts/gen_today.py`.</small>
