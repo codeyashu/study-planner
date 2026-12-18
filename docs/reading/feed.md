@@ -5,65 +5,66 @@ generated: true
 
 # Today's feed
 
-!!! info "39 items from the last 72 h · built Thu 17 Dec 2026 11:53 IST"
+!!! info "40 items from the last 72 h · built Fri 18 Dec 2026 11:15 IST"
     Auto-aggregated from [data/feeds.yml](https://github.com/codeyashu/study-planner/blob/main/data/feeds.yml). Skim titles; open at most 3. The curated picks live in the [digest](../digest/index.md).
 
 ## AI engineering
 
-- [🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics](https://latent.space/p/dyno/) — *Latent Space* · 17 Dec 07:52
+- [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) — *Hugging Face Blog* · 18 Dec 10:30
+- [(AINews) Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads](https://latent.space/p/ainews-claude-conjectures/) — *Latent Space* · 18 Dec 09:09
+- [Quoting Gilad Edelman](https://simonwillison.net/2026/Dec/18/gilad-edelman/) — *Simon Willison* · 18 Dec 05:57
+- [UK mountains in the Grand Canyon](https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/) — *Simon Willison* · 18 Dec 04:02
+- [Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)](https://simonwillison.net/2026/Dec/17/datasette-paper/) — *Simon Willison* · 18 Dec 02:44
+- [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) — *Hugging Face Blog* · 18 Dec 00:54
+- [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) — *Hugging Face Blog* · 17 Dec 23:22
+- [Global post-election report](https://openai.com/index/global-post-election-report) — *OpenAI News* · 17 Dec 22:30
+- [Top 5 AI Software Development Trends of 2026](https://latent.space/p/top-5-ai-dev-trends-2026/) — *Latent Space* · 17 Dec 20:30
+- [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](https://latent.space/p/langchain-agents/) — *Latent Space* · 17 Dec 19:37
+- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) — *Hamel Husain* · 17 Dec 13:30
+- [datasette-enrichments-re2 0.2a0](https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/) — *Simon Willison* · 17 Dec 06:32
+- [re2-pyodide v1.1.20261208](https://simonwillison.net/2026/Dec/17/re2-pyodide/) — *Simon Willison* · 17 Dec 06:12
+- [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) — *OpenAI News* · 17 Dec 05:30
+- [Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡](https://tldr.tech/ai/2026-12-17) — *TLDR AI* · 17 Dec 05:30
 - [Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/) — *Simon Willison* · 17 Dec 05:24
-- [xkcd 3338: Internet Friends](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/) — *Simon Willison* · 17 Dec 03:47
-- [California Brown Pelican](https://simonwillison.net/2026/Dec/16/sighting-420517649/) — *Simon Willison* · 16 Dec 22:05
-- [Hugging Face Memo Series](https://huggingface.co/blog/huggingface/hugging-face-memo-series-security) — *Hugging Face Blog* · 16 Dec 17:50
-- [datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/) — *Simon Willison* · 16 Dec 11:00
-- [(AINews) GPT-6.3 Unshreds Paper and Shreds Minds](https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/) — *Latent Space* · 16 Dec 10:40
-- [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release) — *Hugging Face Blog* · 16 Dec 05:30
 - [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) — *OpenAI News* · 16 Dec 05:30
-- [How Brex is testing Daybreak to speed up security reviews](https://openai.com/business/customer-stories/brex-daybreak-security-reviews) — *OpenAI News* · 16 Dec 05:30
 - [Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮](https://tldr.tech/ai/2026-12-16) — *TLDR AI* · 16 Dec 05:30
-- [Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) — *Simon Willison* · 16 Dec 05:24
-- [How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest](https://latent.space/p/harbor/) — *Latent Space* · 16 Dec 03:21
-- [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) — *Hugging Face Blog* · 15 Dec 23:30
-- [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) — *OpenAI News* · 15 Dec 23:30
 - [Computers and feet](https://www.bensbites.com/p/computers-and-feet) — *Ben's Bites* · 15 Dec 19:49
 - [Can you trust Hugging Face downloads as a metric of success?](https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads) — *Interconnects* · 15 Dec 17:32
 - [How to Evaluate a Vector Database](https://www.decodingai.com/p/how-to-evaluate-a-vector-database) — *Decoding AI* · 15 Dec 17:32
-- [OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡](https://tldr.tech/ai/2026-12-15) — *TLDR AI* · 15 Dec 05:30
-- [Latest open artifacts (#26): New DeepSeek Today!, Thinking Machines on top, and finally getting Qwen 4 amid open-models’ regulatory uncertainty](https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek) — *Interconnects* · 14 Dec 19:16
 
 ## System design
 
+- [FanOut and FanIn: Two Shapes of Distribution](https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution) — *ByteByteGo* · 17 Dec 22:00
+- [How Modern Apps Manage Passwords, API Keys, and Secrets](https://newsletter.systemdesign.one/p/hashicorp-vault-explained) — *System Design Newsletter (Neo Kim)* · 17 Dec 17:53
 - [How Uber Evaluates A Million Agentic Skill Calls Every Month](https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic) — *ByteByteGo* · 16 Dec 22:00
-- [Inside Microsoft’s AI Agent Platform](https://blog.bytebytego.com/p/inside-microsofts-ai-agent-platform) — *ByteByteGo* · 15 Dec 22:00
 
 ## Architecture
 
-- [Pixel: A React Toolkit for Pixel-Perfect Graphical Apps That Run Inside the Terminal](https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 16 Dec 21:08
-- [Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions](https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 16 Dec 20:26
-- [Presentation: Reliable Retrieval for Production AI Systems](https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 16 Dec 16:30
-- [Article: Building Privacy-Aware MCP Servers: An Engineering Runbook](https://www.infoq.com/articles/privacy-aware-mcp-servers-runbook/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 16 Dec 14:30
+- [Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android](https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 18 Dec 00:30
+- [TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains](https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 17 Dec 18:51
+- [Human Advantages of Technology Teams in the Age of AI](https://www.infoq.com/news/2026/12/human-tech-teams-AI/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 17 Dec 17:23
+- [Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection](https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 17 Dec 14:30
 
 ## Python
 
-- [Build a Python Directory Tree Generator for the Command Line](https://realpython.com/directory-tree-generator-python/) — *Real Python* · 16 Dec 19:30
-- [Build a Contact Book With Python, PyQt, and SQLite](https://realpython.com/python-contact-book/) — *Real Python* · 16 Dec 19:30
+- [Simplify Complex Numbers With Python](https://realpython.com/python-complex-numbers/) — *Real Python* · 17 Dec 19:30
+- [How to Add Python to PATH](https://realpython.com/add-python-to-path/) — *Real Python* · 17 Dec 19:30
 
 ## Career & leadership
 
+- [The Pulse: Why did Outlook Email go down for 24 hours?](https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go) — *The Pragmatic Engineer* · 17 Dec 23:53
 - [Building AI agents with Angie Jones](https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones) — *The Pragmatic Engineer* · 16 Dec 22:36
 - [Feature management in the age of AI](https://refactoring.fm/p/how-to-separate-deploy-and-release) — *Refactoring (Luca Rossi)* · 16 Dec 16:31
-- [One dev, a new language, three months: the story of Exact](https://newsletter.pragmaticengineer.com/p/exact-deepdive) — *The Pragmatic Engineer* · 15 Dec 23:07
-- [AI practice, emotional work, and readings!](https://refactoring.fm/p/ai-practice-emotional-work-and-readings) — *Refactoring (Luca Rossi)* · 14 Dec 16:32
 
 ## News
 
-- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) — *Hacker News (best)* · 17 Dec 05:14
-- [Own Your Phone](https://www.ownyourphone.org/) — *Hacker News (best)* · 17 Dec 01:28
-- [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) — *Hacker News (best)* · 17 Dec 00:49
-- [The end of Anna's Archive](https://annas-archive.gl/) — *Hacker News (best)* · 17 Dec 00:28
-- [Internet Friends](https://xkcd.com/3338/) — *Hacker News (best)* · 17 Dec 00:23
-- [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026/) — *Hacker News (best)* · 17 Dec 00:15
-- [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding/) — *Hacker News (best)* · 16 Dec 21:53
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) — *Hacker News (best)* · 18 Dec 00:03
+- [Claude Conjectures](https://www.anthropic.com/conjectures) — *Hacker News (best)* · 17 Dec 22:35
+- [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) — *Hacker News (best)* · 17 Dec 20:31
+- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) — *Hacker News (best)* · 17 Dec 19:54
+- [Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177) — *Hacker News (best)* · 17 Dec 19:54
+- [Reflections on xkcd's “Internet Friends”](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/) — *Hacker News (best)* · 17 Dec 11:25
+- [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded) — *Hacker News (best)* · 17 Dec 10:14
 
 ??? warning "Feeds that failed this run"
 
