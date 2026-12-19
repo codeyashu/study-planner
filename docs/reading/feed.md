@@ -5,32 +5,29 @@ generated: true
 
 # Today's feed
 
-!!! info "40 items from the last 72 h · built Fri 18 Dec 2026 11:15 IST"
+!!! info "37 items from the last 72 h · built Sat 19 Dec 2026 11:06 IST"
     Auto-aggregated from [data/feeds.yml](https://github.com/codeyashu/study-planner/blob/main/data/feeds.yml). Skim titles; open at most 3. The curated picks live in the [digest](../digest/index.md).
 
 ## AI engineering
 
+- [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/) — *Simon Willison* · 19 Dec 03:01
+- [datasette-import-from-url 0.1a1](https://simonwillison.net/2026/Dec/18/datasette-import-from-url/) — *Simon Willison* · 19 Dec 01:28
+- [datasette-open-data-search 0.1a0](https://simonwillison.net/2026/Dec/18/datasette-open-data-search/) — *Simon Willison* · 19 Dec 01:24
+- [The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology](https://latent.space/p/databricks-unity-ontology/) — *Latent Space* · 18 Dec 23:29
+- [ijson-pyodide 3.6.0.post1](https://simonwillison.net/2026/Dec/18/ijson-pyodide/) — *Simon Willison* · 18 Dec 23:00
+- [datasette-unsafe-root-for-all 0.1a0](https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/) — *Simon Willison* · 18 Dec 21:03
+- [Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes](https://latent.space/p/atlassian/) — *Latent Space* · 18 Dec 20:30
+- [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — *OpenAI News* · 18 Dec 17:00
+- [Quoting Hang Xu](https://simonwillison.net/2026/Dec/18/hang-xu/) — *Simon Willison* · 18 Dec 13:33
+- [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) — *OpenAI News* · 18 Dec 13:30
+- [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) — *OpenAI News* · 18 Dec 13:30
 - [Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts) — *Hugging Face Blog* · 18 Dec 10:30
 - [(AINews) Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads](https://latent.space/p/ainews-claude-conjectures/) — *Latent Space* · 18 Dec 09:09
-- [Quoting Gilad Edelman](https://simonwillison.net/2026/Dec/18/gilad-edelman/) — *Simon Willison* · 18 Dec 05:57
-- [UK mountains in the Grand Canyon](https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/) — *Simon Willison* · 18 Dec 04:02
-- [Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)](https://simonwillison.net/2026/Dec/17/datasette-paper/) — *Simon Willison* · 18 Dec 02:44
+- [The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters) — *Hugging Face Blog* · 18 Dec 05:30
+- [Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻](https://tldr.tech/ai/2026-12-18) — *TLDR AI* · 18 Dec 05:30
 - [Adding segmentation and text-free pointing to vLLM for Molmo 3](https://huggingface.co/blog/allenai/molmo3-vllm) — *Hugging Face Blog* · 18 Dec 00:54
-- [Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) — *Hugging Face Blog* · 17 Dec 23:22
-- [Global post-election report](https://openai.com/index/global-post-election-report) — *OpenAI News* · 17 Dec 22:30
-- [Top 5 AI Software Development Trends of 2026](https://latent.space/p/top-5-ai-dev-trends-2026/) — *Latent Space* · 17 Dec 20:30
-- [The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain](https://latent.space/p/langchain-agents/) — *Latent Space* · 17 Dec 19:37
 - [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/) — *Hamel Husain* · 17 Dec 13:30
-- [datasette-enrichments-re2 0.2a0](https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/) — *Simon Willison* · 17 Dec 06:32
-- [re2-pyodide v1.1.20261208](https://simonwillison.net/2026/Dec/17/re2-pyodide/) — *Simon Willison* · 17 Dec 06:12
-- [PerfectTed is making AI everyone’s advantage](https://openai.com/business/customer-stories/perfectted) — *OpenAI News* · 17 Dec 05:30
 - [Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡](https://tldr.tech/ai/2026-12-17) — *TLDR AI* · 17 Dec 05:30
-- [Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/) — *Simon Willison* · 17 Dec 05:24
-- [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) — *OpenAI News* · 16 Dec 05:30
-- [Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮](https://tldr.tech/ai/2026-12-16) — *TLDR AI* · 16 Dec 05:30
-- [Computers and feet](https://www.bensbites.com/p/computers-and-feet) — *Ben's Bites* · 15 Dec 19:49
-- [Can you trust Hugging Face downloads as a metric of success?](https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads) — *Interconnects* · 15 Dec 17:32
-- [How to Evaluate a Vector Database](https://www.decodingai.com/p/how-to-evaluate-a-vector-database) — *Decoding AI* · 15 Dec 17:32
 
 ## System design
 
@@ -40,15 +37,15 @@ generated: true
 
 ## Architecture
 
-- [Google ML Kit Decisions API Brings Fast Text- and Image-Based Decisions to Android](https://www.infoq.com/news/2026/12/google-ml-kit-decisions-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 18 Dec 00:30
-- [TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains](https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 17 Dec 18:51
-- [Human Advantages of Technology Teams in the Age of AI](https://www.infoq.com/news/2026/12/human-tech-teams-AI/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 17 Dec 17:23
-- [Cisco and OpenAI Launch Shirudo for Runtime Vulnerability Protection](https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 17 Dec 14:30
+- [QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production](https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 18 Dec 21:48
+- [LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations](https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 18 Dec 19:46
+- [GitLab Demonstrates Governed Agentic Engineering Across the Software Development Lifecycle](https://www.infoq.com/news/2026/12/gitlab-agentic-engineering-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 18 Dec 17:30
+- [Presentation: Use For](https://www.infoq.com/presentations/rust-lifetimes-polonius-variance-guide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 18 Dec 16:30
 
 ## Python
 
-- [Simplify Complex Numbers With Python](https://realpython.com/python-complex-numbers/) — *Real Python* · 17 Dec 19:30
-- [How to Add Python to PATH](https://realpython.com/add-python-to-path/) — *Real Python* · 17 Dec 19:30
+- [Mistral 5 Flash Draws a Python Reading a Book](https://realpython.com/ai-benchmark-mistral-5-flash/) — *Real Python* · 18 Dec 19:30
+- [Mistral 5 Nano Draws a Python Reading a Book](https://realpython.com/ai-benchmark-mistral-5-nano/) — *Real Python* · 18 Dec 19:30
 
 ## Career & leadership
 
@@ -58,13 +55,13 @@ generated: true
 
 ## News
 
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) — *Hacker News (best)* · 18 Dec 00:03
-- [Claude Conjectures](https://www.anthropic.com/conjectures) — *Hacker News (best)* · 17 Dec 22:35
-- [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) — *Hacker News (best)* · 17 Dec 20:31
-- [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) — *Hacker News (best)* · 17 Dec 19:54
-- [Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177) — *Hacker News (best)* · 17 Dec 19:54
-- [Reflections on xkcd's “Internet Friends”](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/) — *Hacker News (best)* · 17 Dec 11:25
-- [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded) — *Hacker News (best)* · 17 Dec 10:14
+- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) — *Hacker News (best)* · 19 Dec 04:47
+- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) — *Hacker News (best)* · 19 Dec 02:54
+- [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims) — *Hacker News (best)* · 18 Dec 23:50
+- [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor/) — *Hacker News (best)* · 18 Dec 23:36
+- [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/) — *Hacker News (best)* · 18 Dec 22:03
+- [Anthropic's Rattle Language](https://github.com/anthropics/rattle) — *Hacker News (best)* · 18 Dec 21:45
+- [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive/) — *Hacker News (best)* · 18 Dec 19:03
 
 ??? warning "Feeds that failed this run"
 
