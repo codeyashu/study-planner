@@ -5,25 +5,29 @@ generated: true
 
 # Today's feed
 
-!!! info "29 items from the last 72 h · built Mon 21 Dec 2026 11:32 IST"
+!!! info "34 items from the last 72 h · built Tue 22 Dec 2026 12:25 IST"
     Auto-aggregated from [data/feeds.yml](https://github.com/codeyashu/study-planner/blob/main/data/feeds.yml). Skim titles; open at most 3. The curated picks live in the [digest](../digest/index.md).
 
 ## AI engineering
 
+- [(AINews) Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy](https://latent.space/p/ainews-claude-opus-sonnet-5-6/) — *Latent Space* · 22 Dec 08:48
+- [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) — *Simon Willison* · 22 Dec 05:29
+- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) — *Simon Willison* · 22 Dec 05:17
+- [Is It Still Worth Learning to Code in the Age of AI?](https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42) — *Ahead of AI (Raschka)* · 22 Dec 04:40
+- [Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap](https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3) — *Ahead of AI (Raschka)* · 22 Dec 04:23
+- [Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/) — *Simon Willison* · 22 Dec 01:57
+- [How Y Combinator Reinvented Itself for AI / Jared Friedman, Y Combinator](https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/) — *Latent Space* · 22 Dec 01:28
+- [Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters](https://huggingface.co/blog/LiquidAI/lfm3-dflash2) — *Hugging Face Blog* · 21 Dec 23:42
+- [From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano](https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck) — *Hugging Face Blog* · 21 Dec 22:38
+- [How Y Combinator Reinvented Itself for AI — Jared Friedman / Forward Deployed](https://latent.space/p/yc-ai/) — *Latent Space* · 21 Dec 21:30
+- [Introducing OpenAI Voyager](https://openai.com/index/voyager) — *OpenAI News* · 21 Dec 19:30
+- [GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) — *OpenAI News* · 21 Dec 11:30
+- [The next generation of game development](https://openai.com/index/next-generation-game-development) — *OpenAI News* · 21 Dec 11:14
+- [Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥](https://tldr.tech/ai/2026-12-21) — *TLDR AI* · 21 Dec 05:30
 - [The  Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/) — *Simon Willison* · 21 Dec 04:20
 - [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/) — *Simon Willison* · 20 Dec 05:26
 - [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/) — *Simon Willison* · 20 Dec 03:23
 - [Anthropic’s guardrails against open science will rapidly increase AI risk](https://www.interconnects.ai/p/anthropics-guardrails-against-open) — *Interconnects* · 19 Dec 19:54
-- [Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap](https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4) — *Ahead of AI (Raschka)* · 19 Dec 18:21
-- [(AINews) Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod](https://latent.space/p/ainews-gpt-live-1-2/) — *Latent Space* · 19 Dec 11:47
-- [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/) — *Simon Willison* · 19 Dec 03:01
-- [datasette-import-from-url 0.1a1](https://simonwillison.net/2026/Dec/18/datasette-import-from-url/) — *Simon Willison* · 19 Dec 01:28
-- [datasette-open-data-search 0.1a0](https://simonwillison.net/2026/Dec/18/datasette-open-data-search/) — *Simon Willison* · 19 Dec 01:24
-- [The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology](https://latent.space/p/databricks-unity-ontology/) — *Latent Space* · 18 Dec 23:29
-- [Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes](https://latent.space/p/atlassian/) — *Latent Space* · 18 Dec 20:30
-- [Staying in the loop: Measuring human oversight of agent-mediated AI research](https://openai.com/index/human-oversight-of-ai-research) — *OpenAI News* · 18 Dec 17:00
-- [How we built Intelligent UI in ChatGPT](https://openai.com/index/how-we-built-intelligent-ui) — *OpenAI News* · 18 Dec 13:30
-- [Introducing GPT-Live-1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) — *OpenAI News* · 18 Dec 13:30
 
 ## System design
 
@@ -31,26 +35,30 @@ generated: true
 
 ## Architecture
 
-- [Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs](https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 20 Dec 23:30
-- [OpenAI at QCon AI NY 2026: How AI Reshapes Organizations](https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 19 Dec 19:47
-- [Cloudflare Introduces Spending Limits for Workers and Durable Objects](https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 19 Dec 15:59
-- [QCon AI NY 2026 - When Software Becomes a User: Identity and Authorization for Agents in Production](https://www.infoq.com/news/2026/12/agent-identity-authorization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 18 Dec 21:48
+- [groundcover Launches Investigations for On-Call Engineers and AI Agents](https://www.infoq.com/news/2026/12/groundcover-investigations/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 22 Dec 03:42
+- [Java News Roundup: Oracle CSPUs, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia](https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 21 Dec 23:50
+- [Storybook Releases Version 11 with Agent Skills, CSF 4 Factories and a Headless CLI](https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 21 Dec 21:09
+- [Pinterest Rebuilds Guardian Abuse Platform, Reducing Indexed Data Scale from 20K to 1K Columns](https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 21 Dec 20:06
 
 ## Python
 
-- [Python's deque: Implement Efficient Queues and Stacks](https://realpython.com/python-deque/) — *Real Python* · 20 Dec 19:30
-- [Exploring HTTPS With Python](https://realpython.com/python-https/) — *Real Python* · 20 Dec 19:30
+- [Linear Algebra in Python: Matrix Inverses and Least Squares](https://realpython.com/python-linear-algebra/) — *Real Python* · 21 Dec 19:30
+- [Using the "and" Boolean Operator in Python](https://realpython.com/python-and-operator/) — *Real Python* · 21 Dec 19:30
+
+## Career & leadership
+
+- [Previews, linters, and weekly readings!](https://refactoring.fm/p/previews-linters-and-weekly-readings) — *Refactoring (Luca Rossi)* · 21 Dec 16:31
 
 ## News
 
-- [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html) — *Hacker News (best)* · 21 Dec 07:00
-- [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667) — *Hacker News (best)* · 21 Dec 06:20
-- [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails) — *Hacker News (best)* · 21 Dec 06:11
-- [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/) — *Hacker News (best)* · 21 Dec 05:20
-- [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) — *Hacker News (best)* · 21 Dec 01:22
-- [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs) — *Hacker News (best)* · 20 Dec 23:52
-- [It's already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) — *Hacker News (best)* · 20 Dec 22:11
-- [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) — *Hacker News (best)* · 20 Dec 20:36
+- [DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/) — *Hacker News (best)* · 22 Dec 07:48
+- [Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash) — *Hacker News (best)* · 22 Dec 07:40
+- [Opus 5.6 blocks any research in number theory and algebraic geometry](https://twitter.com/littmath/status/2135122318204526837) — *Hacker News (best)* · 22 Dec 05:29
+- ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) — *Hacker News (best)* · 22 Dec 05:04
+- [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces) — *Hacker News (best)* · 22 Dec 02:15
+- [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) — *Hacker News (best)* · 22 Dec 01:22
+- [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) — *Hacker News (best)* · 22 Dec 01:06
+- [Claude sabotaged latest Strata release?](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235) — *Hacker News (best)* · 22 Dec 00:10
 
 ??? warning "Feeds that failed this run"
 
