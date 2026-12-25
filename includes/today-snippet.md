@@ -1,7 +1,8 @@
-**Day 90 · Week 13 — Guardrails & security** · 120 min
+**Day 91 · Week 13 — Guardrails & security** · 120 min
 
-- [ ] **Agentic AI** · 60 min · Lethal trifecta (private data + untrusted content + exfiltration): find every trifecta path in the capstone and design mitigations → [Guardrails & security: OWASP LLM/Agentic Top 10, prompt injection](tracks/agentic-ai/guardrails-security.md) · [resource](https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/) <small>`w13-ai-2`</small>
-- [ ] **Java/Spring AI** · 30 min · Micrometer observations for Spring AI ChatClient/VectorStore; view token metrics → [Observability & testing: Micrometer, OTel, Testcontainers](tracks/java-spring-ai/observability-testing.md) <small>`w13-java-1`</small>
-- [ ] **Communication** · 30 min · Idioms & phrasal verbs: Money talk: bottom line, cost a fortune, break even → [Week 13 drills · day 4](tracks/communication/drills/week-13.md#day-4) <small>`w13-comm-4`</small>
+- [ ] **System Design** · 45 min · AuthN/Z: OAuth2/OIDC flows, token exchange, multi-tenant isolation, zero trust — how MCP OAuth fits → [Security: authN/Z, OAuth2/OIDC, zero trust, multi-tenancy](tracks/system-design/security-authn-authz.md) <small>`w13-sd-2`</small>
+- [ ] **DSA** · 25 min · Course Schedule + Course Schedule II (topological sort) → [Graphs: BFS, DFS, topological sort, union-find](tracks/dsa/graphs.md) · [resource](https://neetcode.io) <small>`w13-dsa-4`</small>
+- [ ] **Python** · 20 min · Rep: FastAPI middleware for OIDC JWT validation + tenant resolution → [FastAPI for production](tracks/python/fastapi-production.md) <small>`w13-py-3`</small>
+- [ ] **Communication** · 30 min · Writing: Executive updates → [Week 13 drills · day 5](tracks/communication/drills/week-13.md#day-5) <small>`w13-comm-5`</small>
 
 *8 unfinished task(s) from the last 7 days — see [Today](today.md).*
