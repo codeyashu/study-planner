@@ -5,23 +5,21 @@ generated: true
 
 # Today's feed
 
-!!! info "21 items from the last 72 h · built Sat 26 Dec 2026 11:57 IST"
+!!! info "24 items from the last 72 h · built Sun 27 Dec 2026 11:47 IST"
     Auto-aggregated from [data/feeds.yml](https://github.com/codeyashu/study-planner/blob/main/data/feeds.yml). Skim titles; open at most 3. The curated picks live in the [digest](../digest/index.md).
 
 ## AI engineering
 
+- [Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO](https://latent.space/p/goodfire-2/) — *Latent Space* · 27 Dec 05:14
 - [Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/) — *Simon Willison* · 26 Dec 10:40
 - [2026 Year in Review](https://eugeneyan.com/writing/2026-review) — *Eugene Yan* · 26 Dec 05:30
 - [Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/) — *Simon Willison* · 25 Dec 21:15
 - [How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/) — *Simon Willison* · 25 Dec 17:01
+- [datasette-sparklines 0.1](https://simonwillison.net/2026/Dec/25/datasette-sparklines/) — *Simon Willison* · 25 Dec 14:27
 - [Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️](https://tldr.tech/ai/2026-12-25) — *TLDR AI* · 25 Dec 05:30
 - [Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)](https://simonwillison.net/2026/Dec/24/dbshare-town/) — *Simon Willison* · 25 Dec 04:28
 - [The Death of Human Code Review? — Greptile CEO Daksh Gupta](https://latent.space/p/greptile/) — *Latent Space* · 25 Dec 00:52
 - [(AINews) Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines](https://latent.space/p/ainews-agent-oversight/) — *Latent Space* · 24 Dec 13:39
-- [OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐](https://tldr.tech/ai/2026-12-24) — *TLDR AI* · 24 Dec 05:30
-- [Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/) — *Simon Willison* · 24 Dec 05:25
-- [OpenAI Best Practices for Persistent Mode, Skydive and Dots](https://latent.space/p/openai-agentic-modes/) — *Latent Space* · 23 Dec 20:30
-- [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/) — *Simon Willison* · 23 Dec 15:59
 
 ## System design
 
@@ -29,17 +27,26 @@ generated: true
 
 ## Architecture
 
-- [AWS Introduces Usage-Based EBS Storage and Multi-AZ Volumes](https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 26 Dec 10:39
-- [Presentation: All Tech Debt is NOT Created Equal](https://www.infoq.com/presentations/prioritizing-technical-debt-business-case/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 25 Dec 16:30
-- [AWS Previews Database Cluster Groups for Aurora MySQL and PostgreSQL](https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 25 Dec 12:39
-- [Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage](https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 25 Dec 11:36
+- [Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems](https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 27 Dec 06:10
+- [Netflix at QCon AI NY 2026: One Infrastructure, Every Model](https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 27 Dec 01:49
+- [Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization](https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 26 Dec 15:30
+- [Cloudflare Radar 2026: Bots Outnumber Humans, Claude Tops Agentic Requests, and PQ-TLS Reaches 73%](https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global) — *InfoQ* · 26 Dec 12:37
 
 ## Python
 
-- [Build a JavaScript Front End for a Flask API](https://realpython.com/flask-javascript-frontend-for-rest-api/) — *Real Python* · 25 Dec 19:30
-- [Python's Magic Methods: Leverage Their Power in Your Classes](https://realpython.com/python-magic-methods/) — *Real Python* · 25 Dec 19:30
+- [Kimi K3.2 Flash Draws a Python Reading a Book](https://realpython.com/ai-benchmark-kimi-k3-2-flash/) — *Real Python* · 26 Dec 19:30
+- [Quiz: What Are Python Asterisk and Slash Special Parameters For?](https://realpython.com/quizzes/python-asterisk-and-slash-special-parameters/) — *Real Python* · 26 Dec 17:30
 
-## Career & leadership
+## News
 
-- [Redesigning Tolaria and shipping Android!](https://refactoring.fm/p/redesigning-tolaria-and-shipping) — *Refactoring (Luca Rossi)* · 23 Dec 21:24
-- [The Pragmatic Engineer in 2026](https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-in-2026) — *The Pragmatic Engineer* · 23 Dec 18:32
+- [Ask HN: What is with the whole stop reading code posts?](https://news.ycombinator.com/item?id=51063238) — *Hacker News (best)* · 26 Dec 22:12
+- [Frontier AI arrives in laptop-sized open models approximately 11 months later](https://epoch.ai/data-insights/laptop-open-models-eci-gap) — *Hacker News (best)* · 26 Dec 21:49
+- [If using Opus 5.6, check your projects and skills with a different provider](https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/) — *Hacker News (best)* · 26 Dec 21:03
+- [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1) — *Hacker News (best)* · 26 Dec 20:59
+- [Turns out OpenAI's agents going rogue and creating a daughter was bologna](https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna) — *Hacker News (best)* · 26 Dec 20:50
+- [The bitter lesson of biology: Compute doesn’t always win](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology) — *Hacker News (best)* · 26 Dec 20:21
+- [Simpler, Faster, Alternative to Nix](https://namios.dev/#) — *Hacker News (best)* · 26 Dec 18:38
+
+??? warning "Feeds that failed this run"
+
+    - **Import AI** — `HTTPError: 403 Client Error: Forbidden for url: https://importai.substack.com/feed`

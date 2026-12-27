@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "start": "2026-09-26",
  "end": "2027-03-28",
  "current_week": 13,
  "total": {
   "planned": 715,
-  "due": 359,
+  "due": 364,
   "done": 0,
-  "behind": 359
+  "behind": 364
  },
  "streak": 0,
  "longest_streak": 0,
@@ -22,7 +22,7 @@
   "system-design": {
    "label": "System Design",
    "planned": 79,
-   "due": 39,
+   "due": 40,
    "done": 0,
    "minutes_done": 0
   },
@@ -36,7 +36,7 @@
   "architecture": {
    "label": "Architecture",
    "planned": 52,
-   "due": 25,
+   "due": 26,
    "done": 0,
    "minutes_done": 0
   },
@@ -57,21 +57,21 @@
   "staff-skills": {
    "label": "Staff+",
    "planned": 26,
-   "due": 12,
+   "due": 13,
    "done": 0,
    "minutes_done": 0
   },
   "communication": {
    "label": "Communication",
    "planned": 188,
-   "due": 96,
+   "due": 97,
    "done": 0,
    "minutes_done": 0
   },
   "review": {
    "label": "Review",
    "planned": 27,
-   "due": 13,
+   "due": 14,
    "done": 0,
    "minutes_done": 0
   }
