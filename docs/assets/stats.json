@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "start": "2026-09-26",
  "end": "2027-03-28",
- "current_week": 13,
+ "current_week": 14,
  "total": {
   "planned": 715,
-  "due": 364,
+  "due": 368,
   "done": 0,
-  "behind": 364
+  "behind": 368
  },
  "streak": 0,
  "longest_streak": 0,
@@ -22,14 +22,14 @@
   "system-design": {
    "label": "System Design",
    "planned": 79,
-   "due": 40,
+   "due": 41,
    "done": 0,
    "minutes_done": 0
   },
   "dsa": {
    "label": "DSA",
    "planned": 133,
-   "due": 68,
+   "due": 69,
    "done": 0,
    "minutes_done": 0
   },
@@ -43,7 +43,7 @@
   "python": {
    "label": "Python",
    "planned": 79,
-   "due": 40,
+   "due": 41,
    "done": 0,
    "minutes_done": 0
   },
@@ -64,7 +64,7 @@
   "communication": {
    "label": "Communication",
    "planned": 188,
-   "due": 97,
+   "due": 98,
    "done": 0,
    "minutes_done": 0
   },
